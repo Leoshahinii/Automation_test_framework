@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Complete E-Commerce Test Suite" verbose="1" parallel="false">
+    
+    <!-- Global Listener për screenshots dhe logging -->
+    <listeners>
+        <listener class-name="core.utilities.TestListener"/>
+    </listeners>
+    
+    <!-- Complete Test Suite - 8 Tests -->
+    <test name="All Tests - Complete Suite" preserve-order="true">
+        <classes>
+            <class name="core.tests.CompleteTestSuite">
+                <methods>
+                    <include name="test01_CreateAccount"/>
+                    <include name="test02_SignIn"/>
+                    <include name="test03_HoverStyleVerification"/>
+                    <include name="test04_SaleProductsStyle"/>
+                    <include name="test05_FiltersVerification"/>
+                    <include name="test06_SortingAndWishlistCount"/>
+                    <include name="test07_CartTotals"/>
+                    <include name="test08_EmptyCart"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Optional: Run by Groups -->
+    <!-- 
+    <test name="Registration and Authentication" group-by-instances="true">
+        <groups>
+            <run>
+                <include name="registration"/>
+                <include name="authentication"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="core.tests.CompleteTestSuite"/>
+        </classes>
+    </test>
+    
+    <test name="Styling Tests">
+        <groups>
+            <run>
+                <include name="styling"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="core.tests.CompleteTestSuite"/>
+        </classes>
+    </test>
+    
+    <test name="Filters and Wishlist">
+        <groups>
+            <run>
+                <include name="filters"/>
+                <include name="wishlist"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="core.tests.CompleteTestSuite"/>
+        </classes>
+    </test>
+    
+    <test name="Cart Tests">
+        <groups>
+            <run>
+                <include name="cart"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="core.tests.CompleteTestSuite"/>
+        </classes>
+    </test>
+    -->
+    
+</suite>
